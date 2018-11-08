@@ -8,4 +8,6 @@ https://communities.ca.com/docs/DOC-231171727-soapui-devtest-importer
 =========
 Create a copy from template
 
+
+
 ![](file:///Users/baipr02/Desktop/Screen Shot 2018-11-08 at 2.23.47 PM.png)
